@@ -1,0 +1,35 @@
+{
+  "android": {
+    "build": 15,
+    "version": "0.3.5",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-15.apk",
+    "sha256": "bf4a5488e044cca30760198169012aa840b658527d5e4c9f9d1dc273c52c8705",
+    "size": 72844712,
+    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "mandatory": false,
+    "date": "2026-12-03T19:04Z",
+    "commit": "4b873eaa"
+  },
+  "musteri": {
+    "build": 15,
+    "version": "0.3.5",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-Musteri-15.apk",
+    "sha256": "2a3e70a67e457ea3f4a8c029e3a3c309fe93244286a27709b6c0450f2896306d",
+    "size": 59765276,
+    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "mandatory": false,
+    "date": "2026-12-03T19:04Z",
+    "commit": "4b873eaa"
+  },
+  "windows": {
+    "build": 15,
+    "version": "0.3.5",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-Windows-15.zip",
+    "sha256": "5475663edceda76f35155e3b4e174496facbf3e2de46ff98d54317e6a3fcaa19",
+    "size": 18967803,
+    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "mandatory": false,
+    "date": "2026-12-03T19:04Z",
+    "commit": "4b873eaa"
+  }
+}
