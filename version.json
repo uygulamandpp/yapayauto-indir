@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 15,
-    "version": "0.3.5",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-15.apk",
-    "sha256": "bf4a5488e044cca30760198169012aa840b658527d5e4c9f9d1dc273c52c8705",
-    "size": 72844712,
-    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "build": 23,
+    "version": "0.4.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-23.apk",
+    "sha256": "ab28b633dbcec94f3832bc02ad2f84f22a8b7f1a3fd09e6d47e301af8ed0012d",
+    "size": 73042120,
+    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
     "mandatory": false,
-    "date": "2026-12-03T19:04Z",
-    "commit": "4b873eaa"
+    "date": "2026-12-03T20:15Z",
+    "commit": "597a27c8"
   },
   "musteri": {
-    "build": 15,
-    "version": "0.3.5",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-Musteri-15.apk",
-    "sha256": "2a3e70a67e457ea3f4a8c029e3a3c309fe93244286a27709b6c0450f2896306d",
-    "size": 59765276,
-    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "build": 23,
+    "version": "0.4.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-Musteri-23.apk",
+    "sha256": "91fc6ba887e997cf6969697375cc963cf1b2a8f50fa9f8f9d8e70dd619b74acf",
+    "size": 59781660,
+    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
     "mandatory": false,
-    "date": "2026-12-03T19:04Z",
-    "commit": "4b873eaa"
+    "date": "2026-12-03T20:15Z",
+    "commit": "597a27c8"
   },
   "windows": {
-    "build": 15,
-    "version": "0.3.5",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-15/YapayAuto-Windows-15.zip",
-    "sha256": "5475663edceda76f35155e3b4e174496facbf3e2de46ff98d54317e6a3fcaa19",
-    "size": 18967803,
-    "notes": "Güncellemeler artık GitHub'dan geliyor [windows]\n- Program güncellemeleri yeni sunucudan (GitHub) indirilir; kullanıcı tarafında değişiklik yok\n- Derleme hattı GitHub Actions'a taşındı (kontrol, Android, Windows, yayın)",
+    "build": 23,
+    "version": "0.4.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-Windows-23.zip",
+    "sha256": "708e024cde17b5f72343d8e028eafeb5e8b5afe2ac4fa153a84f2982246f1663",
+    "size": 18996902,
+    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
     "mandatory": false,
-    "date": "2026-12-03T19:04Z",
-    "commit": "4b873eaa"
+    "date": "2026-12-03T20:15Z",
+    "commit": "597a27c8"
   }
 }
