@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 31,
-    "version": "0.5.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-31.apk",
-    "sha256": "a4c2fb78c4850f810c889408989ac527a8300ffe091e280f057fb4f75685aaa6",
-    "size": 73419884,
-    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
+    "build": 39,
+    "version": "0.6.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-39.apk",
+    "sha256": "03adce87e31d66d3a3e8469a706c0b31081204005aff4eaa4e71ee8ed888ef77",
+    "size": 73436572,
+    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
     "mandatory": false,
-    "date": "2026-12-05T20:48Z",
-    "commit": "52db3c2c"
+    "date": "2026-12-05T21:59Z",
+    "commit": "33fe91be"
   },
   "musteri": {
-    "build": 31,
-    "version": "0.5.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-Musteri-31.apk",
-    "sha256": "6d5704c7dce454f6968eb78bf82c6a1e8a965abac1fbc708acf8ee8746f4b231",
-    "size": 59781656,
-    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
+    "build": 39,
+    "version": "0.6.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-Musteri-39.apk",
+    "sha256": "6d8896c75738ddb1c519a45e7fddeb5055720781ddf404fcb472e7056ae72c13",
+    "size": 59781744,
+    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
     "mandatory": false,
-    "date": "2026-12-05T20:48Z",
-    "commit": "52db3c2c"
+    "date": "2026-12-05T21:59Z",
+    "commit": "33fe91be"
   },
   "windows": {
-    "build": 31,
-    "version": "0.5.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-Windows-31.zip",
-    "sha256": "9d7fea2fe61f8b240c8f7e710044c45b2a1d771eb074847f323d1e6d66d37620",
-    "size": 19037882,
-    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
+    "build": 39,
+    "version": "0.6.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-Windows-39.zip",
+    "sha256": "afd7b3cc4e09b81118afd2bb3ce477e65821aa6d177ce426fcda5889f97aad44",
+    "size": 19051800,
+    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
     "mandatory": false,
-    "date": "2026-12-05T20:48Z",
-    "commit": "52db3c2c"
+    "date": "2026-12-05T21:59Z",
+    "commit": "33fe91be"
   }
 }
