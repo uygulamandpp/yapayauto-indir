@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 23,
-    "version": "0.4.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-23.apk",
-    "sha256": "ab28b633dbcec94f3832bc02ad2f84f22a8b7f1a3fd09e6d47e301af8ed0012d",
-    "size": 73042120,
-    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
+    "build": 31,
+    "version": "0.5.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-31.apk",
+    "sha256": "a4c2fb78c4850f810c889408989ac527a8300ffe091e280f057fb4f75685aaa6",
+    "size": 73419884,
+    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
     "mandatory": false,
-    "date": "2026-12-03T20:15Z",
-    "commit": "597a27c8"
+    "date": "2026-12-05T20:48Z",
+    "commit": "52db3c2c"
   },
   "musteri": {
-    "build": 23,
-    "version": "0.4.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-Musteri-23.apk",
-    "sha256": "91fc6ba887e997cf6969697375cc963cf1b2a8f50fa9f8f9d8e70dd619b74acf",
-    "size": 59781660,
-    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
+    "build": 31,
+    "version": "0.5.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-Musteri-31.apk",
+    "sha256": "6d5704c7dce454f6968eb78bf82c6a1e8a965abac1fbc708acf8ee8746f4b231",
+    "size": 59781656,
+    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
     "mandatory": false,
-    "date": "2026-12-03T20:15Z",
-    "commit": "597a27c8"
+    "date": "2026-12-05T20:48Z",
+    "commit": "52db3c2c"
   },
   "windows": {
-    "build": 23,
-    "version": "0.4.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-23/YapayAuto-Windows-23.zip",
-    "sha256": "708e024cde17b5f72343d8e028eafeb5e8b5afe2ac4fa153a84f2982246f1663",
-    "size": 18996902,
-    "notes": "Yeni görünüm: Kurumsal ve Ferah\n- Açılışta \"Servis takip\": serviste, bugünkü randevu, teslime hazır, tahsil edilecek; servisteki araçlar, randevular, hatırlatmalar\n- Bilgisayarda yan menü, telefonda alt menü: Takip, Randevu, Araçlar, Teşhis, Diğer\n- Ayarlar > Görünüm > Düzen: Kurumsal (lacivert) ya da Ferah (beyaz, sade, günün akışı)\n- İş durumları renkli etiketlerle; renk temaları ve koyu mod korunur",
+    "build": 31,
+    "version": "0.5.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-31/YapayAuto-Windows-31.zip",
+    "sha256": "9d7fea2fe61f8b240c8f7e710044c45b2a1d771eb074847f323d1e6d66d37620",
+    "size": 19037882,
+    "notes": "Servis hesabı ve lisans\n- Açılışta servis kaydı ya da giriş; hesap gerekmeden Demo ile dene\n- 60 gün ücretsiz deneme; e-postaya gelen kodla onay\n- Şifremi unuttum (e-postaya gelen kodla)\n- Deneme/lisans bandı; süre bitince kayıtlar görüntülenir, yeni kayıt açılmaz\n- Ayarlar > Hesap ve lisans\n- Bu cihazdaki kayıtlar yerinde kalır; hesaba geçmeden önce yedek alınır",
     "mandatory": false,
-    "date": "2026-12-03T20:15Z",
-    "commit": "597a27c8"
+    "date": "2026-12-05T20:48Z",
+    "commit": "52db3c2c"
   }
 }
