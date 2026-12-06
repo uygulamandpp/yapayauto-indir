@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 52,
-    "version": "0.7.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-52.apk",
-    "sha256": "e0453d20d369c6f68a58429c5eb133acd3ba30c0062a08ec58c408a2045af5f3",
-    "size": 74485632,
-    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
+    "build": 56,
+    "version": "0.7.1",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-56.apk",
+    "sha256": "7325e182257a11b7b648de38464f0a326e153076e3e3f99250f6f25ca7da2787",
+    "size": 74567652,
+    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
     "mandatory": false,
-    "date": "2026-12-06T02:53Z",
-    "commit": "a8345d5d"
+    "date": "2026-12-06T08:29Z",
+    "commit": "a72f40f6"
   },
   "musteri": {
-    "build": 52,
-    "version": "0.7.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-Musteri-52.apk",
-    "sha256": "2a0884c486639d010d1d7b9bf3fbce6688fcbcabe08d5e1978e7afb248fb7892",
+    "build": 56,
+    "version": "0.7.1",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-Musteri-56.apk",
+    "sha256": "b83363302b7a6839c7e4146af839fa97e7baa7253be029710b341f5969d2855c",
     "size": 59749232,
-    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
+    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
     "mandatory": false,
-    "date": "2026-12-06T02:53Z",
-    "commit": "a8345d5d"
+    "date": "2026-12-06T08:29Z",
+    "commit": "a72f40f6"
   },
   "windows": {
-    "build": 52,
-    "version": "0.7.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-Windows-52.zip",
-    "sha256": "a5d1dc16b3983a01600fc78e67f8cab257377d07ecb4a6376c6591f5ecbecb5f",
-    "size": 19207951,
-    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
+    "build": 56,
+    "version": "0.7.1",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-Windows-56.zip",
+    "sha256": "ba7659306901ed52696680682497ecbf3e784e64849cb8b7fb2d5d3987fab2ee",
+    "size": 19210854,
+    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
     "mandatory": false,
-    "date": "2026-12-06T02:53Z",
-    "commit": "a8345d5d"
+    "date": "2026-12-06T08:29Z",
+    "commit": "a72f40f6"
   }
 }
