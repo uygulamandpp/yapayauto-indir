@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 39,
-    "version": "0.6.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-39.apk",
-    "sha256": "03adce87e31d66d3a3e8469a706c0b31081204005aff4eaa4e71ee8ed888ef77",
-    "size": 73436572,
-    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
+    "build": 52,
+    "version": "0.7.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-52.apk",
+    "sha256": "e0453d20d369c6f68a58429c5eb133acd3ba30c0062a08ec58c408a2045af5f3",
+    "size": 74485632,
+    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
     "mandatory": false,
-    "date": "2026-12-05T21:59Z",
-    "commit": "33fe91be"
+    "date": "2026-12-06T02:53Z",
+    "commit": "a8345d5d"
   },
   "musteri": {
-    "build": 39,
-    "version": "0.6.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-Musteri-39.apk",
-    "sha256": "6d8896c75738ddb1c519a45e7fddeb5055720781ddf404fcb472e7056ae72c13",
-    "size": 59781744,
-    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
+    "build": 52,
+    "version": "0.7.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-Musteri-52.apk",
+    "sha256": "2a0884c486639d010d1d7b9bf3fbce6688fcbcabe08d5e1978e7afb248fb7892",
+    "size": 59749232,
+    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
     "mandatory": false,
-    "date": "2026-12-05T21:59Z",
-    "commit": "33fe91be"
+    "date": "2026-12-06T02:53Z",
+    "commit": "a8345d5d"
   },
   "windows": {
-    "build": 39,
-    "version": "0.6.0",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-39/YapayAuto-Windows-39.zip",
-    "sha256": "afd7b3cc4e09b81118afd2bb3ce477e65821aa6d177ce426fcda5889f97aad44",
-    "size": 19051800,
-    "notes": "Yeni, daha ferah görünüm\n- Yazı alanları çerçeveli ve aralıklı; kart başlıkları belirgin\n- İş emrinde durum adım çubuğu; PDF, WhatsApp ve tahsilat düğmeleri üstte (telefonda altta)\n- Parça/işçilik ekleme tek \"Ekle\" menüsünde; İptal sağ üst menüde\n- Bilgisayarda iş emri, araç ve müşteri sayfaları sol menünün içinde açılır\n- Ayarlar bölümlere ayrıldı",
+    "build": 52,
+    "version": "0.7.0",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-52/YapayAuto-Windows-52.zip",
+    "sha256": "a5d1dc16b3983a01600fc78e67f8cab257377d07ecb4a6376c6591f5ecbecb5f",
+    "size": 19207951,
+    "notes": "Kabul formu, teslim imzası, önerilen işlemler, demirbaş ve emanet\n- Araç kabul formunda hasar çizimi; kabul formu PDF'i ve WhatsApp ile gönderme\n- Teslimde ayrı müşteri imzası (imzasız teslim de mümkün)\n- Önerilen ve yaptırılmayan işlemler; raporda ve araç tekrar gelince hatırlatma\n- Demirbaş ve emanet: alet kimde, ne zaman getirecek; ana sayfada emanetteki ekipmanlar\n- İşlem görmemiş iş emri silinebilir; teslim edilmiş iş iptalinde cari borç geri alınır",
     "mandatory": false,
-    "date": "2026-12-05T21:59Z",
-    "commit": "33fe91be"
+    "date": "2026-12-06T02:53Z",
+    "commit": "a8345d5d"
   }
 }
