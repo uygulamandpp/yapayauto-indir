@@ -1,35 +1,35 @@
 {
   "android": {
-    "build": 56,
-    "version": "0.7.1",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-56.apk",
-    "sha256": "7325e182257a11b7b648de38464f0a326e153076e3e3f99250f6f25ca7da2787",
-    "size": 74567652,
-    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
+    "build": 59,
+    "version": "0.7.2",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-59/YapayAuto-59.apk",
+    "sha256": "1c899909c2724ee0e5e3764cca16e8400d13ff560e021334ee3f7f6aaba6e208",
+    "size": 74567952,
+    "notes": "Tarama dosyası WhatsApp'tan YapayAuto ile açılır; kabul formunda kayıtlı imza kaldırılabilir, boş form iş emri silmeyi engellemez",
     "mandatory": false,
-    "date": "2026-12-06T08:29Z",
-    "commit": "a72f40f6"
+    "date": "2026-12-30T09:18Z",
+    "commit": "cbdaa561"
   },
   "musteri": {
-    "build": 56,
-    "version": "0.7.1",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-Musteri-56.apk",
-    "sha256": "b83363302b7a6839c7e4146af839fa97e7baa7253be029710b341f5969d2855c",
-    "size": 59749232,
-    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
+    "build": 59,
+    "version": "0.7.2",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-59/YapayAuto-Musteri-59.apk",
+    "sha256": "203aa788e9915d04044ab999f669c3a69ee7a3f37d570bf1fa392500b59ebf1d",
+    "size": 59749296,
+    "notes": "Tarama dosyası WhatsApp'tan YapayAuto ile açılır; kabul formunda kayıtlı imza kaldırılabilir, boş form iş emri silmeyi engellemez",
     "mandatory": false,
-    "date": "2026-12-06T08:29Z",
-    "commit": "a72f40f6"
+    "date": "2026-12-30T09:18Z",
+    "commit": "cbdaa561"
   },
   "windows": {
-    "build": 56,
-    "version": "0.7.1",
-    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-56/YapayAuto-Windows-56.zip",
-    "sha256": "ba7659306901ed52696680682497ecbf3e784e64849cb8b7fb2d5d3987fab2ee",
-    "size": 19210854,
-    "notes": "Giriş: Beni hatırla, Şifremi unuttum, Şifreyi değiştir",
+    "build": 59,
+    "version": "0.7.2",
+    "url": "https://github.com/uygulamandpp/yapayauto-indir/releases/download/yapi-59/YapayAuto-Windows-59.zip",
+    "sha256": "b4fc2130c6f35268b6c536db6be65a6de5e63a7f8d8e0f04eeec22db6b802094",
+    "size": 19218760,
+    "notes": "Tarama dosyası WhatsApp'tan YapayAuto ile açılır; kabul formunda kayıtlı imza kaldırılabilir, boş form iş emri silmeyi engellemez",
     "mandatory": false,
-    "date": "2026-12-06T08:29Z",
-    "commit": "a72f40f6"
+    "date": "2026-12-30T09:18Z",
+    "commit": "cbdaa561"
   }
 }
